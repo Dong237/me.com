@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Youxiang Dong website card">
+  <rect width="1200" height="630" fill="#F8FAFC"/>
+  <circle cx="1080" cy="40" r="320" fill="#CCFBF1" opacity=".55"/>
+  <circle cx="90" cy="620" r="260" fill="#FEF3C7" opacity=".55"/>
+  <rect x="80" y="76" width="1040" height="478" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="132" y="168" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="25" font-weight="800">LLM POST-TRAINING · EVALUATION · INFERENCE</text>
+  <text x="132" y="292" fill="#111827" font-family="Inter, system-ui, sans-serif" font-size="86" font-weight="820">Youxiang Dong</text>
+  <text x="132" y="374" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="45" font-weight="650">Language-model systems that can be measured.</text>
+  <rect x="132" y="442" width="180" height="58" rx="12" fill="#111827"/>
+  <text x="160" y="479" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="21" font-weight="800">0.83 ACC</text>
+  <rect x="330" y="442" width="154" height="58" rx="12" fill="#0F766E"/>
+  <text x="358" y="479" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="21" font-weight="800">8x+ INF</text>
+  <rect x="502" y="442" width="248" height="58" rx="12" fill="#B45309"/>
+  <text x="530" y="479" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="21" font-weight="800">0.51 → 0.82+</text>
+</svg>

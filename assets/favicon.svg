@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="YD monogram">
+  <rect width="64" height="64" rx="10" fill="#121512"/>
+  <path d="M15 16h7l10 18 10-18h7L35 40v8h-6v-8L15 16Z" fill="#F7F8F3"/>
+  <path d="M42 47c5.6 0 9-3.3 9-8.3S47.6 30.5 42 30.5h-7V47h7Zm-.4-4.9h-1.2v-6.7h1.2c2.2 0 3.6 1.2 3.6 3.4 0 2.1-1.4 3.3-3.6 3.3Z" fill="#B7892C"/>
+</svg>

@@ -1,0 +1,8 @@
+.DS_Store
+dist/
+*.log
+node_modules/
+.lighthouse-*/
+.qa-*.png
+简历.pdf
+assets/*.pdf
